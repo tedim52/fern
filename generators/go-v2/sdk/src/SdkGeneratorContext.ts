@@ -460,7 +460,7 @@ export class SdkGeneratorContext extends AbstractGoGeneratorContext<SdkCustomCon
         return go.invokeFunc({
             func: go.typeReference({
                 name: "NewStreamer",
-                importPath: this.getRootImportPath(),
+                importPath: this.getInternalImportPath(),
                 generics: [streamPayload]
             }),
             arguments_,
